@@ -1,0 +1,79 @@
+/* يطبق على كل النصوص بالموقع */
+body {
+    font-weight: bold;         /* كل الخطوط عريضة */
+    color: rgb(8, 8, 8);              /* لون النص الأساسي أبيض */
+    font-size: 18px;           /* حجم الخط */
+        font-family: Arial, sans-serif; /* خط أوضح */
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg , #A50044 0%, #004D98 100%);
+  }
+  
+  /* إذا بدك تميز كلمات معينة */
+  mark {
+    background-color: yellow;  /* خلفية صفراء */
+    color: black;              /* لون النص */
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 3px;
+  }
+  
+h1{
+  text-align: center;
+  }
+  .blue-color{
+    color: blue;
+  }
+  .red-color{
+    color: red;
+  }
+  .whatsApp{
+    color:  #34d87a;
+  }
+  .tele{
+    color: #06b6d4;
+  }
+  .you{
+    color: red;
+  }
+  .karam{
+    color: blue;
+}
+.abd{
+    color: red;
+}
+.Amir{
+    color: blue;
+}
+.Riad{
+    color: red;
+}
+.Roy{
+    color: blue;
+}
+.Qais{
+    color: red;
+}
+.my-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: clamp(14px, 2.5vw, 18px); /* حجم خط مرن */
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(45deg, #d94848, #3b6bbf); /* أحمر أغمق وواضح، أزرق أغمق وواضح */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+  
